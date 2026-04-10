@@ -1,0 +1,208 @@
+    *{
+    margin: 0; /*Remover as margens da página */
+    padding: 0; /*Remover os espaços entre os elementos */
+    box-sizing: border-box; /*Criar uma caixa na margens */
+}
+
+body {
+    background-color: #f5f5f5; /*Cor de fundo da página */
+}
+
+.header {
+    background-color: #d50000; /*Cor de fundo */
+    padding: 20px 30px; /* Espaço 20px cima/baixo e 30px esquerda/direita */
+    display: flex; /*Ativar o flexbox */
+    align-items: center; /* Alinhamento dos elementos */
+    justify-content: space-between; /* Espaçamento entre os elementos */
+    margin-bottom: 30px; /* Cria um espaço em baixo do cabeçalho */
+    color: #ffffff;
+}
+
+.blog__title {
+    font-size: 2rem; /* Tamanho da fonte */
+    font-weight: 700; /* Define a espessura do negrito*/
+}
+
+.main {
+    display: flex;
+    padding: 30px;
+    gap: 30px; /* Espaço entre os elemntos filhos*/
+    align-items: flex-start; /* Alinha os elementos no topo */
+}
+
+.posts {
+    width: 70%; /* Largura 70% dos elementos*/
+}
+
+.post--main {
+    width: 100%;
+}
+
+.post--main img {
+    width: 100%;
+    aspect-ratio: 16/8; /* Proporção da imagem 16/8*/
+    border-radius: 10px; /*Borda arredonda*/
+}
+
+.post--main .post__title{
+    font-size: 2rem;
+    font-weight: 800;
+    display: block;
+    margin: 8px 0px;
+}
+
+.post--recent{
+    padding: 20px;
+    border: 1px solid #ddd; /*Borda do card*/
+    border-radius: 5px;
+}
+
+.section__title{
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px; /*Espaço abaixo do título*/
+    display: solid;
+}
+
+.post--generic{
+    padding: 20px;
+    border: 1px solid #d50000;
+    border-radius: 5px;
+}
+
+.post--generic img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.post--recent >div {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); /*Cria colunas automáticas com mínimo de 200px*/
+    gap: 20px;
+}
+
+.post__title{
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: block;
+    margin: 8px 0;/*Espaço acima e abaixo do título*/
+}
+
+.post__description{
+    font: 0.8rem;
+    color: rgba(0, 0, 0, 0.5); /*0.5 = 50% de transparência*/
+    line-height: 22px; /*Define a altura da linha*/
+}
+
+.aside {
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.post--most{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); /*Colunas automáticas com mínimo de 120px*/
+}
+
+.search__section{
+    margin-bottom: 50px;
+}
+
+.search__section input{
+    width: 100%;
+    border: none;
+    background-color: #fefefe;
+    padding: 20px;
+    border: 1px solid #c5c6f3;
+    outline: none; /*Remove a borda azul quando o imput é selecionado*/
+}
+
+a {
+    color: #ffffff;
+}
+
+.footer{ 
+    background-color: #d50000;
+    text-align: center;
+    padding: 40px;
+    margin-top: 100px;
+    color: #ffffff;
+}
+
+footer{
+    background:#d50000;
+    color:white;
+    padding:30px;
+    margin-top:40px;
+}
+
+footer h2{
+    margin-bottom:10px;
+}
+
+footer p{
+    margin-bottom:15px;
+}
+
+footer a img{
+    margin-right:10px;
+    transition:0.3s;
+}
+
+footer a img:hover{
+    transform:scale(1.2);
+}
+
+</style>
+<style>
+footer{
+    background:#1f1f1f;
+    color:white;
+    padding:40px 20px;
+    margin-top:40px;
+}
+
+.footer-container{
+    max-width:1000px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.footer-col{
+    width:15%;
+    margin-bottom:20px;
+}
+
+.footer-col h2{
+    margin-bottom:10px;
+    border-bottom:2px solid #ffffff;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+.footer-col p{
+    text-align:justify;
+    margin-top:10px;
+}
+
+.redes a img{
+    margin-right:10px;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.redes a img:hover{
+    transform:scale(1.2);
+}
+
+.copy{
+    text-align:center;
+    margin-top:20px;
+    border-top:1px solid #ffffff;
+    padding-top:10px;
+    font-size:14px;
+}
